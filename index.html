@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Palm Crescent Resort</title><link rel="stylesheet" href="css/style.css">
+<script src="lib/aframe.min.js"></script><script src="js/world.js"></script><script src="js/components.js"></script><script src="js/models.js"></script><script src="js/extras.js"></script><script src="js/more.js"></script><script src="js/ride.js"></script></head>
+<body>
+<a-scene renderer="antialias:true;toneMapping:ACESFilmic;exposure:1.15" cursor="rayOrigin:mouse" raycaster="objects:.hot" daynight polish fog="type:linear;color:#cfe9f2;near:55;far:420">
+  <a-sky id="sky" color="#8fd3f4"></a-sky>
+  <a-entity id="amb" light="type:hemisphere;color:#dff6ff;groundColor:#4a8f8a;intensity:1.4"></a-entity>
+  <a-entity id="sun" light="type:directional;color:#fff1d6;intensity:1.6" position="30 40 10"></a-entity>
+  <a-entity ocean></a-entity>
+  <a-entity resort></a-entity>
+  <a-entity models></a-entity>
+  <a-entity extras></a-entity>
+  <a-entity more></a-entity>
+  <a-entity ride></a-entity>
+  <a-entity id="player" player position="0 0.6 16"><a-camera id="cam" position="0 1.65 0" wasd-controls="enabled:false" look-controls></a-camera></a-entity>
+</a-scene>
+<nav id="places" class="glass" aria-label="Places"></nav>
+<div id="clock" class="glass"><b id="time">10:26</b><span id="weather">29°C sunny</span></div>
+<aside id="info" class="glass" hidden><button id="close" aria-label="Close">×</button><h2></h2><p></p></aside>
+<div id="dock" class="glass"><button id="view">First person</button><button id="night">Night</button><button id="walk">Walk ▲</button></div>
+<p id="help">WASD to walk, Shift to run, drag to look, V to change view</p>
+</body></html>

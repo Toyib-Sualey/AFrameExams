@@ -1,0 +1,11 @@
+body{font-family:"Segoe UI",system-ui,sans-serif;color:#102a33}
+.glass{position:fixed;z-index:5;background:rgba(255,255,255,.72);backdrop-filter:blur(12px);border:1px solid #fff8;border-radius:14px}
+button{font:600 12px inherit;background:none;border:0;border-radius:9px;padding:6px 10px;cursor:pointer;color:inherit}
+button:hover,button:focus-visible{background:#fff;outline:2px solid #0a9396}
+#places{right:14px;top:14px;display:flex;flex-direction:column;padding:6px;text-align:left}
+#clock{left:14px;bottom:14px;padding:8px 14px;font-size:12px}#clock b{font-size:18px;margin-right:10px}
+#dock{left:50%;bottom:14px;transform:translateX(-50%);display:flex;padding:4px;white-space:nowrap}
+#info{right:150px;top:14px;width:230px;padding:14px;font-size:13px;line-height:1.5}
+#info h2{font-size:17px;margin:0 0 6px}#close{float:right}
+#help{position:fixed;left:14px;top:2px;color:#fff;font-size:12px;text-shadow:0 1px 3px #000}
+@media(max-width:700px){#help{display:none}#clock{bottom:62px}#info{left:14px;right:auto;top:auto;bottom:118px}}
